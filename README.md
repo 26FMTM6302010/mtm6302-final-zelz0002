@@ -5,25 +5,32 @@
 **Course:** MTM6302 Web Development with JavaScript  
 **Milestone:** 2 - Application Plan and Architecture
 
-This repository contains the application plan and low-fidelity wireframes for the assigned Houseplant Watering Tracker project.
 
-## Required Features
+# Houseplant Watering Tracker
 
-- F1: Add a plant
-- F2: See what needs water
-- F3: Mark a plant as watered
-- F4: Remove a plant
-- F5: Clear all plants
+LeafLog is a plant watering tracker that helps users keep track of their houseplants and watering schedules.
 
-## Project Documentation
+## Live Website
 
-- [Application Plan PDF](docs/Houseplant_Watering_Tracker_Milestone_2_Plan_FINAL.pdf)
-- [Editable Word Document](docs/Houseplant_Watering_Tracker_Milestone_2_Plan_FINAL.docx)
-- [Mobile Wireframe](docs/houseplant-mobile-figma-wireframe.png)
-- [Desktop Wireframe](docs/houseplant-desktop-figma-wireframe.png)
-- [Original Client Brief](docs/mtm6302-milestone-1-siva0064.pdf)
-- [Communication Log](docs/communication-log.md)
 
-## Developer
 
-Abbas Zelzle
+## GitHub Repository
+
+[View the project repository](ADD-YOUR-GITHUB-REPOSITORY-LINK)
+
+## Project Documents
+
+- Milestone 2 planning document
+- Desktop low-fidelity wireframe
+- Mobile low-fidelity wireframe
+- Milestone 3 progress note
+
+## Planned Features
+
+- Add a plant and its watering schedule.
+- View the plant collection.
+- Check watering dates and statuses.
+- Mark a plant as watered.
+- Remove individual plants.
+- Clear the plant collection.
+- Save plant information using Local Storage.
