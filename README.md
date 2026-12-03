@@ -12,11 +12,11 @@ LeafLog is a plant watering tracker that helps users keep track of their housepl
 
 ## Live Website
 
-
+https://26fmtm6302010.github.io/mtm6302-final-zelz0002/
 
 ## GitHub Repository
 
-[View the project repository](ADD-YOUR-GITHUB-REPOSITORY-LINK)
+https://github.com/26FMTM6302010/mtm6302-final-zelz0002
 
 ## Project Documents
 
