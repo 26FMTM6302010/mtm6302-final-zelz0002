@@ -133,6 +133,9 @@ REMAINING JAVASCRIPT IMPLEMENTATION PLAN
   and upcoming plants last.
 - Sort plants by their next watering date within each group.
 - Display the empty message when the collection has no plants.
+- Calculate how many days have passed since each plant was watered.
+- Display the last-watered date and the number of days since watering.
+- Recalculate these values whenever the page loads.
 
 
 4. MARK A PLANT AS WATERED

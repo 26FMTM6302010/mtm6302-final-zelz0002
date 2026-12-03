@@ -3,20 +3,22 @@
 
 /* GENERAL PAGE STYLES */
 
+
 :root {
     --green: #426b50;
     --green-dark: #304d39;
     --green-light: #edf4ed;
     --red: #a34b43;
-    --red-light: #f8eae8;
-    --yellow: #98712d;
-    --yellow-light: #f7f0df;
+    --red-light: #f8eeee;
+    --yellow: #987b36;
+    --yellow-light: #f7f3e7;
     --text: #29382e;
     --muted: #778078;
     --border: #e1e8e0;
     --background: #f8faf7;
     --white: #ffffff;
 }
+
 
 * {
     box-sizing: border-box;
@@ -406,35 +408,67 @@ nav a:hover {
 
 /* EXAMPLE STATES */
 
+
+/* INTERFACE STATE EXAMPLES */
+
 .state-examples {
-    display: none;
+    margin: 24px 0;
+}
+
+.state-examples details {
+    padding: 14px 16px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.state-examples summary {
+    color: var(--green-dark);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.state-example-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 14px;
 }
 
 .state-card {
     padding: 14px;
-    background: var(--white);
-    border: 1px dashed var(--border);
+    background: var(--green-light);
+    border: 1px solid var(--border);
     border-radius: 10px;
 }
 
 .state-card h3 {
     margin: 0;
+    color: var(--green-dark);
     font-size: 12px;
 }
 
 .state-card p {
-    margin: 4px 0 0;
+    margin: 5px 0 0;
     color: var(--muted);
     font-size: 11px;
 }
 
 .success-state {
-    background: #f0f6ef;
+    background: #edf5ed;
 }
 
 .error-state {
-    background: #fbefed;
+    background: var(--red-light);
 }
+
+@media (max-width: 650px) {
+    .state-example-list {
+        grid-template-columns: 1fr;
+    }
+}
+
 
 /* FOOTER */
 

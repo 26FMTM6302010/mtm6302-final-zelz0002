@@ -1,61 +1,90 @@
 
 # Milestone 3 Progress Note
 
-## Interface work
+## Completed interface work
 
-I created the main interface for the Houseplant Watering Tracker using HTML and CSS.
+I created the Houseplant Watering Tracker interface using HTML and CSS.
 
-The page includes the navigation bar, plant summary cards, Add a Plant form, plant collection, watering status labels, action buttons, and footer.
+The page includes:
+- Navigation links.
+- A page heading and description.
+- Overdue, due-today, and upcoming summary cards.
+- An Add a Plant form.
+- A plant collection with sample plants.
+- Watered, Remove, and Clear all buttons.
+- An empty-state message.
+- A footer.
 
 ## Design changes
 
-The original low-fidelity wireframe used a two-column layout. The Add a Plant form was on the left, and the plant collection was on the right.
+The original low-fidelity wireframe used a two-column layout, with the Add a Plant form on the left and the plant collection on the right.
 
-I kept this layout while making some changes to the visual design. I used green, red, and yellow to make the watering statuses easier to recognize. I also added rounded cards, spacing, and button styling to make the information easier to read.
+I kept this layout but made some visual changes during development. I used green as the main colour, with red and yellow to distinguish watering statuses. I also added rounded cards, spacing, and button styling.
 
-I used LeafLog as a shorter name in the navigation instead of repeating the full project title, Houseplant Watering Tracker.
+I used LeafLog as a shorter name in the navigation instead of repeating the full project title.
 
-I also planned the layout to adjust to smaller screens.
+I adjusted the layout for smaller screens and added visible keyboard focus styles.
+
+## Interface states
+
+The page includes an empty state, success example, and error example.
+
+The examples are inside an expandable section called "View interface state examples". This keeps them separate from the normal dashboard.
+
+The initial state is represented by the page startup process. The project does not use an outside API, so an API loading screen is not required.
 
 ## JavaScript progress
 
-I started the JavaScript file and added functions for:
+I added JavaScript functions for:
 
 - Getting today's date.
 - Calculating the next watering date.
-- Checking a plant's watering status.
+- Checking watering status.
 - Validating plant information.
 
-I added comments explaining the steps needed for the remaining JavaScript features.
+I also documented the planned steps for loading and saving plants, adding plants, displaying the collection, marking plants as watered, removing plants, and clearing all saved plants.
 
-## Remaining work
+The remaining interactions have not yet been implemented.
 
-The following features still need to be completed:
+## Remaining JavaScript work
 
-1. Loading saved plants from Local Storage.
-2. Adding and displaying new plants.
-3. Sorting plants by watering status.
-4. Updating a plant after it has been watered.
-5. Removing individual plants.
-6. Clearing the plant collection.
-7. Saving changes in Local Storage.
-8. Testing the empty, success, and error states.
+1. Select the required HTML elements.
+2. Load and validate saved plant data.
+3. Connect the Add a Plant form.
+4. Display and sort the plant collection.
+5. Update summary counts.
+6. Connect the Watered buttons.
+7. Connect the Remove buttons.
+8. Connect the Clear all button and confirmation.
+9. Save changes using Local Storage.
+10. Test the empty, success, and error messages.
 
 ## Known limitations
 
-The plant cards currently show sample information to demonstrate the interface.
+The plant cards currently use sample information to demonstrate the interface.
 
-The remaining buttons and form actions still need JavaScript functionality.
+The form and action buttons still need their JavaScript functionality.
 
-The project does not require an outside API.
+Plant symbols are decorative and do not represent actual plant photographs.
 
-## Testing
+The application does not require an outside API.
 
-The following checks still need to be completed:
+## Inspection results
 
-- Desktop layout.
-- Mobile layout.
-- Keyboard navigation.
-- Form labels and input fields.
-- Browser console.
-- Published GitHub Pages website.
+Testing has not yet been completed.
+
+The following checks remain:
+
+- Check the desktop layout.
+- Check the mobile layout.
+- Check for horizontal scrolling.
+- Test keyboard navigation and visible focus.
+- Check form labels and messages.
+- Check the browser console.
+- Open the published website and check its layout and assets.
+
+## Client communication
+
+The project follows the five features in the assigned client brief.
+
+The client clarification responses and decisions are recorded in the Milestone 2 planning document and communication log.

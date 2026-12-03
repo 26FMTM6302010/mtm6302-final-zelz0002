@@ -127,7 +127,7 @@
                             <h3>Monstera</h3>
                             <p>Every 7 days · Last watered Nov 25</p>
                         </div>
-                        <span class="status overdue-status">Overdue by 4 days</span>
+                        <span class="status overdue-status">Overdue by 1 day</span>
                         <button class="water-button" type="button">Watered</button>
                         <button class="remove-button" type="button">Remove</button>
                     </article>
@@ -186,29 +186,44 @@
 
         </div>
 
-        <section class="state-examples" aria-label="Example messages">
+        
+<section class="state-examples" aria-labelledby="state-heading">
+
+    <details>
+        <summary id="state-heading">View interface state examples</summary>
+
+        <div class="state-example-list">
 
             <article class="state-card">
-                <h3>No plants yet</h3>
-                <p>Add your first plant above to start tracking.</p>
+                <h3>Initial state</h3>
+                <p>The page opens and checks for saved plants.</p>
+            </article>
+
+            <article class="state-card">
+                <h3>Empty state</h3>
+                <p>No plants yet. Add your first plant above to start tracking.</p>
             </article>
 
             <article class="state-card success-state">
-                <h3>Plant added</h3>
-                <p>Your plant has been added to the list.</p>
+                <h3>Success state</h3>
+                <p>Plant added. Your plant has been added to the list.</p>
             </article>
 
             <article class="state-card error-state">
-                <h3>Unable to load saved plants</h3>
-                <p>Your saved data could not be read.</p>
+                <h3>Error state</h3>
+                <p>Unable to load saved plants. Your saved data could not be read.</p>
             </article>
 
-        </section>
+        </div>
+    </details>
+
+</section>
+
 
     </main>
 
     <footer class="site-footer">
-        <p>© 2026 Stitch. Houseplant Watering Tracker.</p>
+        <p>© 2026 ABBAS. Houseplant Watering Tracker.</p>
     </footer>
 
     <script src="JS/script.js"></script>
