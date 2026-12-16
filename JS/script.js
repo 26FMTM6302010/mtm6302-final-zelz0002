@@ -238,9 +238,9 @@ function loadPlants() {
     try {
         const savedPlants = localStorage.getItem(STORAGE_KEY);
 
-        // Show sample plants only the first time the app opens.
+        // Start with an empty collection for new users.
         if (savedPlants === null) {
-            plants = createSamplePlants();
+            plants = [];
             savePlants();
             return;
         }
@@ -290,7 +290,11 @@ function loadPlants() {
 
 // 5. STARTING SAMPLE PLANTS
 
-// These sample plants appear the first time someone opens the app.
+/*
+These sample plants are kept as reference examples.
+They are not loaded into the application.
+New users start with an empty collection.
+
 function createSamplePlants() {
     const today = getToday();
 
@@ -333,6 +337,7 @@ function createSamplePlants() {
         }
     ];
 }
+*/
 
 
 // 6. DISPLAY THE PLANT COLLECTION
