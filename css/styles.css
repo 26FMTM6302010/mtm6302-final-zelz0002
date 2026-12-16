@@ -1,9 +1,6 @@
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700&display=swap');
 
-/* GENERAL PAGE STYLES */
-
-
 :root {
     --green: #426b50;
     --green-dark: #304d39;
@@ -19,7 +16,6 @@
     --white: #ffffff;
 }
 
-
 * {
     box-sizing: border-box;
 }
@@ -28,14 +24,18 @@ html {
     scroll-behavior: smooth;
 }
 
+
 body {
     margin: 0;
-    background: var(--background);
+    background-color: var(--background);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='%23dce9dc' stroke='%23e4b8c3' stroke-width='1' opacity='.38'%3E%3Cpath d='M42 96 C14 77 20 47 42 33 C64 48 70 77 42 96Z' transform='rotate(-45 42 65)'/%3E%3Cpath d='M42 34 L42 95 M42 55 L29 48 M42 68 L56 59 M42 81 L31 74' fill='none' stroke='%23e4b8c3' stroke-width='1'/%3E%3Cpath d='M78 67 C54 49 59 20 78 8 C98 22 102 49 78 67Z' transform='rotate(35 78 38)'/%3E%3Cpath d='M78 9 L78 66 M78 28 L65 21 M78 42 L91 33 M78 54 L67 48' fill='none' stroke='%23e4b8c3' stroke-width='1'/%3E%3Cpath d='M112 106 C84 86 91 56 112 44 C134 59 139 86 112 106Z' transform='rotate(55 112 75)'/%3E%3Cpath d='M112 45 L112 105 M112 63 L99 57 M112 77 L126 68 M112 91 L100 84' fill='none' stroke='%23e4b8c3' stroke-width='1'/%3E%3Cpath d='M165 75 C138 55 144 25 165 15 C186 30 191 56 165 75Z' transform='rotate(-35 165 45)'/%3E%3Cpath d='M165 16 L165 74 M165 34 L152 27 M165 48 L179 40 M165 62 L153 55' fill='none' stroke='%23e4b8c3' stroke-width='1'/%3E%3Cpath d='M180 176 C153 156 159 126 180 115 C202 130 207 157 180 176Z' transform='rotate(40 180 145)'/%3E%3Cpath d='M180 116 L180 175 M180 134 L167 128 M180 148 L194 139 M180 162 L168 155' fill='none' stroke='%23e4b8c3' stroke-width='1'/%3E%3Cpath d='M115 206 C88 186 94 156 115 145 C137 160 142 187 115 206Z' transform='rotate(-45 115 175)'/%3E%3Cpath d='M115 146 L115 205 M115 164 L102 157 M115 178 L129 169 M115 192 L103 185' fill='none' stroke='%23e4b8c3' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 260px 260px;
     color: var(--text);
     font-family: 'DM Sans', Arial, sans-serif;
     font-size: 15px;
     line-height: 1.5;
 }
+
 
 button,
 input {
@@ -83,7 +83,8 @@ nav {
 
 nav a {
     color: var(--muted);
-    font-size: 13px;
+    font-size: 16px;
+    font-weight: 500;
     text-decoration: none;
 }
 
@@ -107,6 +108,7 @@ nav a:hover {
 .intro p {
     margin: 8px 0 0;
     color: var(--muted);
+    font-size: 18px;
 }
 
 /* SUMMARY CARDS */
@@ -129,7 +131,7 @@ nav a:hover {
 .summary-card h2 {
     margin: 0;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 14px;
     font-weight: 700;
     letter-spacing: 1px;
     text-transform: uppercase;
@@ -138,7 +140,7 @@ nav a:hover {
 .summary-card p {
     margin: 3px 0 0;
     color: var(--muted);
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .summary-card .summary-number {
@@ -198,7 +200,7 @@ nav a:hover {
 }
 
 .form-field label {
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 700;
 }
 
@@ -210,6 +212,7 @@ nav a:hover {
     background: var(--white);
     border: 1px solid #d4ded4;
     border-radius: 8px;
+    font-size: 17px;
 }
 
 .form-field input::placeholder {
@@ -230,7 +233,7 @@ nav a:hover {
     background: var(--green);
     border: 1px solid var(--green);
     border-radius: 8px;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 700;
 }
 
@@ -243,7 +246,7 @@ nav a:hover {
     min-height: 18px;
     margin: 2px 0 0;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 14px;
 }
 
 /* PLANT COLLECTION */
@@ -263,7 +266,7 @@ nav a:hover {
 .eyebrow {
     margin: 0 0 4px;
     color: var(--green);
-    font-size: 10px;
+    font-size: 13px;
     font-weight: 700;
     letter-spacing: 1.2px;
     text-transform: uppercase;
@@ -279,7 +282,7 @@ nav a:hover {
     margin-left: 6px;
     color: var(--muted);
     font-family: 'DM Sans', Arial, sans-serif;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
 }
 
@@ -292,7 +295,7 @@ nav a:hover {
     background: var(--white);
     border: 1px solid #cbd8cb;
     border-radius: 8px;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
 }
 
@@ -336,21 +339,22 @@ nav a:hover {
 
 .plant-info h3 {
     margin: 0;
-    font-size: 13px;
+    font-size: 16px;
     font-weight: 700;
 }
 
 .plant-info p {
     margin: 3px 0 0;
     color: var(--muted);
-    font-size: 10px;
+    font-size: 14px;
 }
 
 .status {
     display: inline-block;
-    padding: 5px 9px;
+    padding: 6px 10px;
     border-radius: 20px;
-    font-size: 10px;
+    font-size: 13px;
+    font-weight: 600;
     white-space: nowrap;
 }
 
@@ -376,8 +380,8 @@ nav a:hover {
     background: var(--green);
     border: 1px solid var(--green);
     border-radius: 8px;
-    font-size: 10px;
-    font-weight: 600;
+    font-size: 13px;
+    font-weight: 700;
 }
 
 .remove-button {
@@ -386,7 +390,8 @@ nav a:hover {
     color: var(--muted);
     background: transparent;
     border: 0;
-    font-size: 11px;
+    font-size: 14px;
+    font-weight: 500;
     text-decoration: underline;
     text-underline-offset: 2px;
 }
@@ -404,10 +409,37 @@ nav a:hover {
     border: 1px dashed var(--border);
     border-radius: 12px;
     text-align: center;
+    font-size: 16px;
 }
 
-/* EXAMPLE STATES */
+/* NOTIFICATIONS */
 
+.notification {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    padding: 13px 16px;
+    color: var(--green-dark);
+    background: #edf5ed;
+    border: 1px solid #cbdccb;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.notification[hidden] {
+    display: none;
+}
+
+.notification button {
+    color: var(--green-dark);
+    background: transparent;
+    border: 0;
+    font-size: 20px;
+    line-height: 1;
+}
 
 /* INTERFACE STATE EXAMPLES */
 
@@ -424,7 +456,7 @@ nav a:hover {
 
 .state-examples summary {
     color: var(--green-dark);
-    font-size: 13px;
+    font-size: 16px;
     font-weight: 700;
     cursor: pointer;
 }
@@ -446,13 +478,13 @@ nav a:hover {
 .state-card h3 {
     margin: 0;
     color: var(--green-dark);
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .state-card p {
     margin: 5px 0 0;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 14px;
 }
 
 .success-state {
@@ -463,13 +495,6 @@ nav a:hover {
     background: var(--red-light);
 }
 
-@media (max-width: 650px) {
-    .state-example-list {
-        grid-template-columns: 1fr;
-    }
-}
-
-
 /* FOOTER */
 
 .site-footer {
@@ -479,7 +504,7 @@ nav a:hover {
     background: var(--white);
     border-top: 1px solid var(--border);
     text-align: center;
-    font-size: 11px;
+    font-size: 14px;
 }
 
 .site-footer p {
@@ -490,7 +515,8 @@ nav a:hover {
 
 a:focus-visible,
 button:focus-visible,
-input:focus-visible {
+input:focus-visible,
+summary:focus-visible {
     outline: 3px solid #9ab89e;
     outline-offset: 3px;
 }
@@ -528,7 +554,7 @@ input:focus-visible {
     }
 
     nav a {
-        font-size: 11px;
+        font-size: 14px;
     }
 
     .intro {
@@ -545,7 +571,7 @@ input:focus-visible {
     }
 
     .summary-card h2 {
-        font-size: 9px;
+        font-size: 12px;
         letter-spacing: 0.5px;
     }
 
@@ -554,7 +580,7 @@ input:focus-visible {
     }
 
     .summary-card p {
-        font-size: 10px;
+        font-size: 13px;
     }
 
     .dashboard {
@@ -584,6 +610,10 @@ input:focus-visible {
         grid-column: 2 / 4;
         justify-self: start;
     }
+
+    .state-example-list {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* SMALL MOBILE */
@@ -602,7 +632,7 @@ input:focus-visible {
     }
 
     nav a {
-        font-size: 10px;
+        font-size: 13px;
     }
 
     .collection-heading h2 {
